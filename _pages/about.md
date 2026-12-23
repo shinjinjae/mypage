@@ -7,8 +7,10 @@ redirect_from:
   - /about.html
 ---
 
-Mechanical engineer specializing in robotics, dynamic modeling, and control.  
-My research focuses on model-based control, dynamic parameter identification, and safety certification for robotic systems.
+I am a robotics researcher at Sungkyunkwan University, working on how robots measure and use contact forces.  
+My main topic is on-site calibration of six-axis force/torque sensors, so that mobile manipulators can estimate external forces accurately even on inclined surfaces. I also work on robot dynamics modeling, parameter identification, and manipulator motion planning.
+
+See my [publications]({{ site.baseurl }}/publications/) and [portfolio]({{ site.baseurl }}/portfolio/).
 
 - Born: 1992
 - Affiliation: Sungkyunkwan University
@@ -19,19 +21,18 @@ My research focuses on model-based control, dynamic parameter identification, an
 - **2011** – Entered Inje University, Mechanical & Automotive Engineering  
 - **2011 – 2013** – Completed Military Service (Republic of Korea Air Force)  
 - **2017** – B.S., Mechanical & Automotive Engineering, Inje University  
-- **2017 – Present** – Combine Program, Department of Mechanical Engineering, Sungkyunkwan University  
+- **2017 – Present** – Integrated M.S./Ph.D. Program, Department of Mechanical Engineering, Sungkyunkwan University  
 
 ## 🎓 Education
 
 ### Sungkyunkwan University  
-**M.S. in Mechanical Engineering** (2017 – Present)  
+**Integrated M.S./Ph.D. Program in Mechanical Engineering** (2017 – Present)  
 - Research Area: Robotics Control, Model Identification, Safe Learning  
-- Advisor: (Hyungpil Moon Name)
+- Advisor: Prof. Hyungpil Moon
 
 
 ### Inje University  
 **B.S. in Mechanical & Automotive Engineering** (2011 – 2017)
-TODO-(수상내역 추가할 수 있으면 추가?)
 
 ## 🔬 Research Interests
 
@@ -62,6 +63,3 @@ TODO-(수상내역 추가할 수 있으면 추가?)
 - Gazebo
 - CopeliaSim
 - Linux  
-
-
-======

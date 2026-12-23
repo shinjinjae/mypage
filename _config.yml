@@ -28,7 +28,7 @@ author:
   name             : "Jinjae Shin"
   pronouns         : # example: "she/her"  
   bio              : # Short biography for the left-hand sidebar
-  location         : "수원시 금곡로"
+  location         : "수원시"
   employer         : "수원시 성균관 대학교"
   uri              : # URL
   email            : "jinjae92@gmail.com" 
@@ -91,6 +91,8 @@ publication_category:
     title: 'Journal Articles'    
   conferences:
     title: 'Conference Papers'
+  domestic:
+    title: 'Domestic Conference Papers'
 
 # Site Settings
 teaser                   :  # filename of teaser fallback teaser image placed in /images/ for social media previews
